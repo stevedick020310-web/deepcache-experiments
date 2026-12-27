@@ -1,0 +1,1 @@
+{"i": 103, "method": "d3", "seed": 26103, "prompt": "a bowl of ramen with eggs, surreal pastel collage", "seconds": 2.321127900002466, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 13.571043491205918, "ssim": 0.40683708527881474, "lpips": 0.3810254633426666}

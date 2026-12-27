@@ -1,0 +1,1 @@
+{"i": 52, "method": "d3", "seed": 26052, "prompt": "a silver robot playing chess, clay miniature diorama", "seconds": 2.2991408000016236, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 18.25648850869925, "ssim": 0.7925191638638642, "lpips": 0.11983869969844818}

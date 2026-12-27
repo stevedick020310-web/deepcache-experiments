@@ -1,0 +1,1 @@
+{"i": 13, "method": "d3", "seed": 26013, "prompt": "a bowl of ramen with eggs, documentary photograph", "seconds": 2.304659100002027, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 17.158655673270093, "ssim": 0.6793811324301379, "lpips": 0.13917580246925354}

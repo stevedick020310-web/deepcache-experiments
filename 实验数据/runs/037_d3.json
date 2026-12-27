@@ -1,0 +1,1 @@
+{"i": 37, "method": "d3", "seed": 26037, "prompt": "a violin beside a candle, cinematic still at sunset", "seconds": 2.3067622000016854, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 17.567866946845687, "ssim": 0.6632248458353178, "lpips": 0.12056832015514374}

@@ -1,0 +1,16 @@
+DeepCache==0.1.1
+diffusers==0.35.2
+huggingface-hub==0.35.3
+lpips==0.1.4
+matplotlib==3.11.0
+numpy==2.5.1
+pandas==3.0.3
+pillow==12.3.0
+regex==2026.12.19
+safetensors==0.8.0
+scikit-image==0.26.0
+scipy==1.18.0
+tokenizers==0.22.1
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+transformers==4.56.2

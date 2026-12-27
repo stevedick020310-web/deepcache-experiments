@@ -1,0 +1,1 @@
+{"i": 95, "method": "d3", "seed": 26095, "prompt": "a glass greenhouse in snow, wide angle photograph at dawn", "seconds": 2.3290854999941075, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 24.164207899263175, "ssim": 0.7992031558858024, "lpips": 0.08842948824167252}

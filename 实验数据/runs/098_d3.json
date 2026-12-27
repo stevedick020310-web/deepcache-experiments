@@ -1,0 +1,1 @@
+{"i": 98, "method": "d3", "seed": 26098, "prompt": "a kingfisher diving into water, surreal pastel collage", "seconds": 2.3044874999977765, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 20.70697307935942, "ssim": 0.7003385657044836, "lpips": 0.19092461466789246}

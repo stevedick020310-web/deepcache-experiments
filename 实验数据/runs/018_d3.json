@@ -1,0 +1,1 @@
+{"i": 18, "method": "d3", "seed": 26018, "prompt": "a kingfisher diving into water, watercolor on paper", "seconds": 2.3100586000000476, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 24.94439240015526, "ssim": 0.8651712342337975, "lpips": 0.10165812820196152}

@@ -1,0 +1,1 @@
+{"i": 107, "method": "d3", "seed": 26107, "prompt": "a violin beside a candle, surreal pastel collage", "seconds": 2.31013140000141, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 20.95407946209278, "ssim": 0.6675560660860325, "lpips": 0.16572371125221252}

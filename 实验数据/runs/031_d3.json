@@ -1,0 +1,1 @@
+{"i": 31, "method": "d3", "seed": 26031, "prompt": "a lighthouse on a cliff, cinematic still at sunset", "seconds": 2.3098802999957115, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 29.407778930282376, "ssim": 0.9552170458494137, "lpips": 0.026316847652196884}

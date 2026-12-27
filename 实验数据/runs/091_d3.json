@@ -1,0 +1,1 @@
+{"i": 91, "method": "d3", "seed": 26091, "prompt": "a lighthouse on a cliff, wide angle photograph at dawn", "seconds": 2.3300466000000597, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 18.23506377333879, "ssim": 0.6712747912665341, "lpips": 0.17925947904586792}

@@ -1,0 +1,1 @@
+{"i": 63, "method": "d3", "seed": 26063, "prompt": "a bowl of ramen with eggs, impressionist oil painting", "seconds": 2.307400499994401, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 16.743540633003374, "ssim": 0.619609306550441, "lpips": 0.14720770716667175}

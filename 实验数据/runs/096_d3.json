@@ -1,0 +1,1 @@
+{"i": 96, "method": "d3", "seed": 26096, "prompt": "a sailboat on a lake, wide angle photograph at dawn", "seconds": 2.318934499999159, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 23.473344482222444, "ssim": 0.8958592290211467, "lpips": 0.07439485192298889}

@@ -1,0 +1,1 @@
+{"i": 65, "method": "d3", "seed": 26065, "prompt": "a glass greenhouse in snow, impressionist oil painting", "seconds": 2.3048337000000174, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 23.98344444949297, "ssim": 0.8346508738168801, "lpips": 0.04865884780883789}

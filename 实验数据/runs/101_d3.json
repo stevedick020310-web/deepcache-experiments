@@ -1,0 +1,1 @@
+{"i": 101, "method": "d3", "seed": 26101, "prompt": "a lighthouse on a cliff, surreal pastel collage", "seconds": 2.3104062999991584, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 22.287348045390694, "ssim": 0.7406387790610607, "lpips": 0.09334108233451843}

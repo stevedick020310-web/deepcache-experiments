@@ -1,0 +1,1 @@
+{"i": 55, "method": "d3", "seed": 26055, "prompt": "a glass greenhouse in snow, clay miniature diorama", "seconds": 2.335501800000202, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 16.0030329556341, "ssim": 0.6356156903849995, "lpips": 0.22702759504318237}

@@ -1,0 +1,1 @@
+{"i": 45, "method": "d3", "seed": 26045, "prompt": "a glass greenhouse in snow, intricate ink illustration", "seconds": 2.304050599996117, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 16.556171892492372, "ssim": 0.5393082052941699, "lpips": 0.16072238981723785}

@@ -1,0 +1,1 @@
+{"i": 50, "method": "d3", "seed": 26050, "prompt": "a steam train crossing a viaduct, clay miniature diorama", "seconds": 2.305616199999349, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 18.206560299470866, "ssim": 0.6678065889347761, "lpips": 0.14937134087085724}

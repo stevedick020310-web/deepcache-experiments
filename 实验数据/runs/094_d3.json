@@ -1,0 +1,1 @@
+{"i": 94, "method": "d3", "seed": 26094, "prompt": "a fox sleeping under a tree, wide angle photograph at dawn", "seconds": 2.340722300003108, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 20.57642965912645, "ssim": 0.7249464664128027, "lpips": 0.11812160164117813}

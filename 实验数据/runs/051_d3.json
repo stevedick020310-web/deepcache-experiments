@@ -1,0 +1,1 @@
+{"i": 51, "method": "d3", "seed": 26051, "prompt": "a lighthouse on a cliff, clay miniature diorama", "seconds": 2.306761899999401, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 22.74771011564757, "ssim": 0.7900158059186039, "lpips": 0.10657047480344772}

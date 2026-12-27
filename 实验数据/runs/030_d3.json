@@ -1,0 +1,1 @@
+{"i": 30, "method": "d3", "seed": 26030, "prompt": "a steam train crossing a viaduct, cinematic still at sunset", "seconds": 2.318191799997294, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 21.999986975907333, "ssim": 0.828936815948059, "lpips": 0.06360436975955963}

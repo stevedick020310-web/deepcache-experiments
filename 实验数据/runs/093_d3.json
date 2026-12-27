@@ -1,0 +1,1 @@
+{"i": 93, "method": "d3", "seed": 26093, "prompt": "a bowl of ramen with eggs, wide angle photograph at dawn", "seconds": 2.329931899999792, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 15.80387801685253, "ssim": 0.6603489237390662, "lpips": 0.19206610321998596}

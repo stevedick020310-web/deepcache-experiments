@@ -1,0 +1,1 @@
+{"i": 32, "method": "d3", "seed": 26032, "prompt": "a silver robot playing chess, cinematic still at sunset", "seconds": 2.3128144000002067, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 14.529542431705234, "ssim": 0.5259269833914088, "lpips": 0.2523871064186096}

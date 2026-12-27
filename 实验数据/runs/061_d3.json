@@ -1,0 +1,1 @@
+{"i": 61, "method": "d3", "seed": 26061, "prompt": "a lighthouse on a cliff, impressionist oil painting", "seconds": 2.297496200000751, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 25.869046572076225, "ssim": 0.8529201850750737, "lpips": 0.07245001941919327}

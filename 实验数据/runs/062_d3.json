@@ -1,0 +1,1 @@
+{"i": 62, "method": "d3", "seed": 26062, "prompt": "a silver robot playing chess, impressionist oil painting", "seconds": 2.300205999999889, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 18.905981036825523, "ssim": 0.792238351086235, "lpips": 0.11791761219501495}

@@ -1,0 +1,1 @@
+{"i": 104, "method": "d3", "seed": 26104, "prompt": "a fox sleeping under a tree, surreal pastel collage", "seconds": 2.32292089999828, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 22.658392064668618, "ssim": 0.8277018256744982, "lpips": 0.07081349194049835}

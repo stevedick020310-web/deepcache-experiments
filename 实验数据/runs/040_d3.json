@@ -1,0 +1,1 @@
+{"i": 40, "method": "d3", "seed": 26040, "prompt": "a steam train crossing a viaduct, intricate ink illustration", "seconds": 2.326790599996457, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 11.038345165769135, "ssim": 0.4772462176036015, "lpips": 0.209116131067276}

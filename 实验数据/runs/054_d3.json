@@ -1,0 +1,1 @@
+{"i": 54, "method": "d3", "seed": 26054, "prompt": "a fox sleeping under a tree, clay miniature diorama", "seconds": 2.3020627000005334, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 19.84295285849052, "ssim": 0.7436989992588302, "lpips": 0.18097536265850067}

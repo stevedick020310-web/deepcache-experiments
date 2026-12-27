@@ -1,0 +1,1 @@
+{"i": 22, "method": "d3", "seed": 26022, "prompt": "a silver robot playing chess, watercolor on paper", "seconds": 2.308310000000347, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 16.789483190581873, "ssim": 0.7037713717685247, "lpips": 0.127947598695755}

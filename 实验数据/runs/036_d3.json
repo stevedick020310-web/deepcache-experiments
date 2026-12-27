@@ -1,0 +1,1 @@
+{"i": 36, "method": "d3", "seed": 26036, "prompt": "a sailboat on a lake, cinematic still at sunset", "seconds": 2.3233523999952013, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 24.18863113191207, "ssim": 0.8754908713579098, "lpips": 0.05651075392961502}

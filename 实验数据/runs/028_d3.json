@@ -1,0 +1,1 @@
+{"i": 28, "method": "d3", "seed": 26028, "prompt": "a kingfisher diving into water, cinematic still at sunset", "seconds": 2.3095565999974497, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 26.674143765685344, "ssim": 0.9211255772848217, "lpips": 0.036988768726587296}

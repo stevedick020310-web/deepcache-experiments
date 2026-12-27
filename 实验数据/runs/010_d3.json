@@ -1,0 +1,1 @@
+{"i": 10, "method": "d3", "seed": 26010, "prompt": "a steam train crossing a viaduct, documentary photograph", "seconds": 2.308072199994058, "MiB": 2792.8544921875, "steps": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48], "changes": [], "psnr": 22.373746868305613, "ssim": 0.7742787298216279, "lpips": 0.1017591655254364}
